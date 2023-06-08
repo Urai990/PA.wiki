@@ -11,3 +11,5 @@
 11. As a user I would like my PA to be able to suggest how long a particular task will take. 
 12. As a user I would like my PA to track how efficiently I use my time. 
 13. As a user I would like my PA to encourage me not to procrastinate.  
+14. As a user I would like to be able to tell my PA how often to remind me of certain deadlines. 
+15. As a user I would like my PA to suggest a schedule for the day for me. 
